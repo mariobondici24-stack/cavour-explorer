@@ -1,0 +1,684 @@
+:root {
+  --text-color: #ffffff;
+}
+
+.App {
+  text-align: center;
+}
+
+p.read-more {
+  visibility: hidden;
+  margin-top: -35px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Times New Roman", Times, serif;
+}
+
+.install-link {
+  background-color: #bd0c1d;
+}
+
+#root > div > nav > ul:nth-child(1) > li > a > b {
+  color: #fff;
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+h2,
+h1,
+#root > div > div > div > div > figure {
+  text-align: center;
+}
+
+.article,
+#root > div > div > div > div {
+  text-align: center;
+}
+
+table {
+  width: 100%;
+}
+
+.accordion-header .accordion-button {
+  text-align: center;
+  justify-content: center; /* Se i bottoni sono flex o inline-flex */
+}
+
+/* Media query per schermi più piccoli in orientamento orizzontale */
+@media screen and (max-height: 400px) and (orientation: landscape) {
+  .header {
+    position: absolute; /* O absolute se vuoi che scrolli con la pagina */
+    padding: 0px 10px;
+  }
+
+  .menu {
+    position: absolute; /* Menu non più fisso, scorre con la pagina */
+    height: auto; /* Altezza automatica per consentire il layout naturale */
+    max-height: none; /* Rimuovi l'altezza massima impostata precedentemente */
+    overflow-y: visible; /* Nessuna scrollbar interna necessaria */
+  }
+
+  .main-content {
+    margin-top: 0; /* Rimuovi il margine superiore quando l'header non è fisso */
+  }
+
+  p {
+    margin-bottom: 0rem !important;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .menu-icon {
+    padding-right: 15px !important;
+    padding-right: 15px !important; /* Assicurati che questa regola sia applicata sui dispositivi mobili */
+  }
+
+  .footer-menu {
+    padding-bottom: 20px; /* Aggiungi ulteriore padding inferiore sui dispositivi mobili */
+	z-index: 9999;
+	
+  }
+}
+
+/* Stile per l'header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff; /* O qualsiasi colore preferisci */
+  /*padding: 10px 10px 0px;*/
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000; /* Assicurati che l'header abbia il più alto z-index */
+}
+
+.btn-lg {
+  --bs-btn-font-size: 1rem !important;
+}
+
+/* Logo dell'app */
+.logo-container {
+  flex-shrink: 0;
+}
+
+.logo {
+  height: 100px; /* Adatta l'altezza in base al tuo design */
+}
+
+/* Icona del menu (hamburger, ecc.) */
+.menu-icon {
+  cursor: pointer;
+  z-index: 1001; /* Deve essere maggiore di quello dell'header per essere cliccabile */
+  padding-right: 10px;
+}
+
+.menu-icon .fa {
+  transition: transform 0.3s ease;
+}
+
+.menu-icon.open .fa {
+  transform: rotate(90deg);
+}
+
+/* Stile per il menu */
+.menu {
+  display: none;
+  position: fixed;
+  top: 50px; /* Adatta questo valore all'altezza del tuo header */
+  left: 0;
+  width: 100vw;
+  height: calc(100vh - 50px); /* Adatta questo valore all'altezza del tuo header */
+  background-color: #eee; /* Scegli un colore di sfondo appropriato */
+  z-index: 900; /* Meno dell'header per mantenere l'header sopra era 100 */
+  overflow-y: auto; /* Permette lo scroll all'interno del menu */
+  padding-top: 60px;
+  box-sizing: border-box;
+  transition: transform 0.3s ease;
+  transform: translateX(-100%); /* Nasconde il menu fuori dalla vista a sinistra */
+}
+
+.menu.open {
+  display: block; /* O usa transform: translateY(0); per un'animazione */
+  transform: translateY(0); /* Se stai animando l'entrata del menu */
+}
+
+/* Contenuto principale */
+.main-content {
+  padding-top: 130px; /* Deve essere uguale o superiore all'altezza totale dell'header più padding */
+  /* Assicurati che ci sia spazio sufficiente per compensare l'altezza dell'header */
+  padding-bottom: 40px;
+}
+
+nav.menu ul {
+  list-style-type: none;
+  margin-top: 10px;
+  margin-bottom: 0;
+  padding-left: 0;
+  padding-right: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+nav.menu li {
+  border-bottom: 1px solid #ccc;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+nav.menu li a {
+  text-decoration: none;
+  color: #64686f;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 25px;
+  padding-right: 10px;
+  display: block;
+}
+
+nav.menu li a:hover {
+  background-color: #c1c1c4;
+  color: #333;
+}
+
+.App-logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  cursor: pointer;
+}
+
+.App-logo {
+  max-width: 50vmin;
+  transition: transform 0.3s;
+}
+
+.App-logo-container:hover .App-logo {
+  transform: scale(1.05);
+}
+
+@media (min-width: 320px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 100% !important;
+    }
+}
+
+
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.background-image-container {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+}
+
+.overlay-title {
+  color: var(--text-color);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.fullscreen-modal.open {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  z-index: 1000;
+  transform: translateX(0);
+  transition: transform 0.5s ease-in-out;
+}
+
+.fullscreen-modal .content {
+  padding: 40px;
+  max-width: 800px;
+  color: #fff;
+  overflow-y: auto;
+}
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  background-color: red;
+  color: white;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border: none;
+}
+
+.article a {
+  margin-bottom: 20px;
+}
+
+.article + .article {
+  margin-top: 20px;
+}
+
+audio {
+  width: 100%;
+  height: 34px;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner {
+  border: 4px solid rgba(0, 0, 0, 0.1);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border-left-color: #09f;
+  animation: spin 1s linear infinite;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin: -18px 0 0 -18px;
+}
+
+.wp-block-image.aligncenter.size-full {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.article-content {
+  max-width: 100%; /* O la larghezza che preferisci */
+  margin: 0 auto; /* Questo allinea al centro */
+  text-align: center; /* Testo allineato a sinistra, ma il contenitore è centrato */
+}
+
+.footer {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px;
+  background-color: #f0f0f0;
+}
+
+.footer button {
+  padding: 5px 10px;
+}
+
+.btn-primary {
+  width: 100%;
+}
+
+.btn-lg {
+  --bs-btn-border-radius: 0 !important;
+}
+
+.footer-menu {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #f8f9fa;
+  padding: 10px 0;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  border-top: 1px solid #dee2e6;
+  z-index: 1000; /* Assicurati che il footer sia sopra le FAQ */
+  margin-left:-10px;
+  
+}
+
+.icon {
+  font-size: 24px; /* Dimensione delle icone */
+  cursor: pointer;
+}
+
+.article + .article {
+  margin-bottom: 20px;
+}
+
+.chatbot-container {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  max-width: 350px;
+  margin: auto;
+}
+
+.chatbot-message {
+  background-color: #e0e0e0;
+  border-radius: 20px;
+  padding: 10px 20px;
+  margin: 10px 0;
+  max-width: 80%;
+}
+
+.chatbot-message.user {
+  background-color: #4e8df5;
+  color: white;
+  margin-left: auto;
+}
+
+.chatbot-button {
+  background-color: #4e8df5;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+  margin: 5px 0;
+}
+
+#send-message-button {
+  background-color: #bd0c1d;
+  color: #fff;
+}
+
+/* Aggiungi qui ulteriori stili */
+
+.loading-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.loading-logo {
+  width: 150px; /* Riduci la dimensione del logo */
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.loading-text {
+  font-size: 24px;
+  color: #333;
+}
+
+.loading-text span {
+  color: #bd0c1d; /* Colore per la parte "Explorer" */
+}
+
+@media only screen and (max-width: 768px) {
+  .quotes-carousel {
+    padding-bottom: 80px; /* Aggiungi ulteriore padding inferiore sui dispositivi mobili */
+    width: 90%;
+    margin: 0 auto;
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff; /* O qualsiasi colore preferisci */
+  padding: 10px 0px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000; /* Assicurati che l'header abbia il più alto z-index */
+}
+
+.title-container {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app-title {
+  font-size: 1.2em;
+  color: #333;
+  margin: 0;
+}
+
+.app-title-explorer {
+  color: #bd0c1d; /* Cambia il colore della parte "explorer" se desideri */
+}
+
+#faq-page-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.8);
+  z-index: 100; /* Assicurati che sia sotto l'header e il footer */
+}
+
+#dropdown-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+#faq-dropdown {
+  max-width: 90%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+#video-container {
+  width: 100%;
+  max-width: 600px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 65px; /* Aggiungi margine superiore per abbassare il video */
+  z-index: 200; /* Inferiore a quello del menu */
+}
+
+#close-video-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: red;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  z-index: 10; /* Assicurati che sia sopra il video */
+}
+
+#faq-video {
+  width: 100%;
+  object-fit: cover;
+}
+
+.footer-menu {
+  display: flex;
+  justify-content: space-around;
+  background-color: #f8f8f8;
+  padding: 10px 0;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  z-index: 1100; /* Assicurati che il footer sia sopra le FAQ */
+}
+
+.footer-menu .icon {
+  font-size: 24px;
+  cursor: pointer;
+  color: #333;
+}
+
+.footer-menu .icon:hover {
+  color: #007bff;
+}
+
+
+/* Header Styles */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff; /* O qualsiasi colore preferisci */
+  padding: 10px 0px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000; /* Assicurati che l'header abbia il più alto z-index */
+}
+
+/* Posizionamento dello switcher della lingua */
+.language-selector {
+  display: flex;
+  flex-direction: row;
+  position: absolute;
+  top: 10px; /* Posizionamento rispetto alla parte superiore */
+  right: 10px; /* Posizionamento rispetto alla destra */
+  z-index: 1001; /* Assicurati che sia sopra l'hamburger */
+}
+
+.language-selector button {
+  background: #f0f0f0;
+  border: none;
+  padding: 5px 10px;
+  margin: 0 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.language-selector button:hover {
+  background: #e0e0e0;
+}
+
+
+/* Stili per il modal */
+.modal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 1000;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    position: relative;
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+}
+
+.close-button {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Stili per il video dentro il modal */
+.modal-content video {
+    width: 100%;
+    height: auto;
+    max-width: 90vw;
+    display: block;
+    margin: 0 auto;
+}
+
+@media screen and (max-width: 768px) {
+    .modal-content video {
+        max-width: 100%;
+    }
+}
+
+video {
+  min-height: 200px; /* Prova a variare il valore */
+  width: 100%;
+  max-width: 90vw;
+  max-height: 80vh;
+  border-radius: 8px;
+}
+
+
+video::-webkit-media-controls {
+  display: flex !important;
+}
+
+video::-webkit-media-controls-fullscreen-button {
+  display: flex !important;
+}
+
+
+/* App.css (dopo @import 'leaflet/dist/leaflet.css';) */
+.leaflet-top.leaflet-left {
+	position: fixed !important; /* Fissa i controlli rispetto al viewport */
+  top: 120px !important; /* Adatta in base all'altezza del tuo header */
+  left: 10px !important; /* Se vuoi aggiustare anche il margine a sinistra */
+}
+
+

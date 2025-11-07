@@ -1,0 +1,26 @@
+.geo-error-box {
+  display: flex;
+  flex-direction: column; /* Disposizione verticale del logo e del messaggio */
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Imposta l'altezza della pagina intera */
+  background-color: #f8f8f8; /* Colore di sfondo leggero */
+  text-align: center; /* Centra il contenuto */
+}
+
+.geo-error-box p {
+  padding: 20px;
+  background-color: #fff; /* Sfondo bianco per il messaggio */
+  border-radius: 10px; /* Angoli arrotondati */
+  font-size: 1.2rem; /* Aumenta la dimensione del testo */
+  color: #333; /* Colore del testo */
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Leggera ombreggiatura */
+  margin-top: 15px; /* Aggiungi spazio tra il logo e il messaggio */
+}
+
+.geo-logo {
+  max-width: 100px; /* Dimensione massima del logo */
+  margin-bottom: 15px; /* Spazio sotto il logo */
+  object-fit: contain; /* Assicurati che l'immagine non venga deformata */
+}

@@ -1,0 +1,30 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /biglietti/{ticketId} {
+      // Permette getDoc() e getDocs(query...) su biglietti
+      allow get:  if true;
+      allow list: if true;
+
+      // Consente update SOLO se da "unused"→"used"
+      allow update: if
+        resource.data.status == "unused"
+        && request.resource.data.status == "used";
+
+      // Blocca create / delete
+      allow create, delete: if false;
+    }
+
+    match /cronologia/{entryId} {
+      allow get, list: if true;
+      allow create, update, delete: if false;
+    }
+
+    // Catch-all: solo lettura per le altre collezioni
+    match /{collezione}/{docId} {
+      allow get, list: if true;
+      allow create, update, delete: if false;
+    }
+  }
+}

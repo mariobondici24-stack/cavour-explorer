@@ -1,0 +1,51 @@
+/* src/components/MindARFaceGlasses.css */
+
+/* il container full-screen */
+.ar-container {
+  position:     fixed;
+  top:          0;
+  left:         0;
+  width:        100vw;
+  height:       100vh;
+  overflow:     hidden;
+  z-index:      1000;
+}
+
+/* assicura che il video occupi tutto lo schermo */
+.ar-container video {
+  position:   absolute;
+  top:        0;
+  left:       0;
+  width:      100%;
+  height:     100%;
+  object-fit: cover;
+  /* se vuoi specchiarlo: */
+  transform:  scaleX(-1);
+  z-index:    1000;
+}
+
+/* e che il canvas WebGL sia sopra al video */
+.ar-container canvas {
+  position:       absolute;
+  top:            0;
+  left:           0;
+  width:          100%;
+  height:         100%;
+  pointer-events: none;
+  z-index:        1001;
+}
+
+/* il bottone di scatto rimane al top layer */
+.ar-capture-btn {
+  position:     absolute;
+  bottom:       80px;
+  left:         50%;
+  transform:    translateX(-50%);
+  padding:      12px 20px;
+  font-size:    1rem;
+  background:   #fff;
+  border:       2px solid #333;
+  border-radius:8px;
+  cursor:       pointer;
+  z-index:      1002;
+}

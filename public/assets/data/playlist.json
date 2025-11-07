@@ -1,0 +1,52 @@
+[
+  {
+    "title": "G.Mameli: Inno nazionale",
+    "url": "https://francescor65.sg-host.com/wp-content/uploads/2024/05/INNO-DI-MAMELI.mp3",
+    "lyrics": "https://francescor65.sg-host.com/wp-content/uploads/2024/12/inno-di-mameli.lrc",
+    "images": [
+      "https://francescor65.sg-host.com/wp-content/uploads/2024/12/inno-image1.jpg",
+      "https://francescor65.sg-host.com/wp-content/uploads/2024/12/inno-image2.jpg"
+    ],
+    "description": "L'inno nazionale italiano scritto da Goffredo Mameli."
+  },
+  {
+    "title": "G.Verdi: Va pensiero",
+    "url": "https://francescor65.sg-host.com/wp-content/uploads/2024/05/Giuseppe-Verdi-Nabucco-Va-pensiero-Riccardo-Muti.mp3",
+    "lyrics": "https://francescor65.sg-host.com/wp-content/uploads/2024/12/va-pensiero.lrc",
+    "images": [
+      "https://francescor65.sg-host.com/wp-content/uploads/2024/12/va-pensiero-image1.jpg",
+      "https://francescor65.sg-host.com/wp-content/uploads/2024/12/va-pensiero-image2.jpg"
+    ],
+    "description": "Coro celebre dell'opera Nabucco di Giuseppe Verdi."
+  },
+  {
+    "title": "Inno a Garibaldi",
+    "url": "https://francescor65.sg-host.com/wp-content/uploads/2024/05/inno-a-garibaldi.mp3",
+    "lyrics": "https://francescor65.sg-host.com/wp-content/uploads/2024/12/inno-a-garibaldi.lrc",
+    "images": [
+      "https://francescor65.sg-host.com/wp-content/uploads/2024/12/inno-garibaldi-image1.jpg",
+      "https://francescor65.sg-host.com/wp-content/uploads/2024/12/inno-garibaldi-image2.jpg"
+    ],
+    "description": "Un inno patriottico che celebra Giuseppe Garibaldi e lo spirito del Risorgimento."
+  },
+  {
+    "title": "Marcia Reale",
+    "url": "https://francescor65.sg-host.com/wp-content/uploads/2024/05/marcia-reale.mp3",
+    "lyrics": "https://francescor65.sg-host.com/wp-content/uploads/2024/12/marcia-reale.lrc",
+    "images": [
+      "https://francescor65.sg-host.com/wp-content/uploads/2024/12/marcia-reale-image1.jpg",
+      "https://francescor65.sg-host.com/wp-content/uploads/2024/12/marcia-reale-image2.jpg"
+    ],
+    "description": "Una marcia che evoca l'orgoglio nazionale e il percorso verso l'unificazione dell'Italia."
+  },
+  {
+    "title": "Canto dell'Unità",
+    "url": "https://francescor65.sg-host.com/wp-content/uploads/2024/05/canto-dell-unita.mp3",
+    "lyrics": "https://francescor65.sg-host.com/wp-content/uploads/2024/12/canto-dell-unita.lrc",
+    "images": [
+      "https://francescor65.sg-host.com/wp-content/uploads/2024/12/canto-unita-image1.jpg",
+      "https://francescor65.sg-host.com/wp-content/uploads/2024/12/canto-unita-image2.jpg"
+    ],
+    "description": "Un brano che celebra il cammino verso l'unità nazionale, simbolo dello spirito risorgimentale."
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "projects": {
+    "default": "memoriale-cavour",
+    "staging": "parcocavour"
+  },
+  "targets": {},
+  "etags": {},
+  "dataconnectEmulatorConfig": {}
+}

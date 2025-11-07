@@ -1,0 +1,28 @@
+# Dipendenze Node
+/node_modules
+
+# Ambienti virtuali Python
+/venv/
+/venv_3_11/
+/venv310/
+
+# Cartelle di build e output
+/build/
+/dist/
+
+# Modelli di Machine Learning e dati salvati
+/efficientdet_saved_model/
+/efficientdet_tfls_model/
+/saved_models/
+
+# Log
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Variabili d'ambiente
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local

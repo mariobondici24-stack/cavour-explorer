@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pin shape -->
+  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#388E3C"/>
+  <!-- Leaf inside -->
+  <path d="M12 6c-1.1 0-2 .9-2 2 0 .28.06.55.16.8L12 12l1.84-3.2c.1-.25.16-.52.16-.8 0-1.1-.9-2-2-2z" fill="#A5D6A7"/>
+</svg>

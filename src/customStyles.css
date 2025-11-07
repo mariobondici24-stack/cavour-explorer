@@ -1,0 +1,34 @@
+
+:root {
+  --bs-primary: #bd0c1d;
+}
+
+.btn-primary {
+  --bs-btn-bg: #bd0c1d;
+  --bs-btn-border-color:#bd0c1d;
+  background-color: var(--bs-btn-bg) !important;; 
+}
+
+
+.accordion-button:not(.collapsed) {
+  color: #fff !important;
+  background-color: #bd0c1d !important;
+  border-color: #bd0c1d !important;
+  
+  
+ 
+}
+
+h1, h2, h3{ color:#bd0c1d }
+
+.accordion-button {
+    
+    background-color: #d0d3d9; 
+	display: block !important;
+	}
+
+
+
+
+
+/*# sourceMappingURL=customStyles.css.map */

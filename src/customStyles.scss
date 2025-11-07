@@ -1,0 +1,4 @@
+$primary: #123456; // Il tuo nuovo colore primario
+.btn-primary  {
+    background-color: $primary; // Uso della variabile
+  }

@@ -1,0 +1,21 @@
+/* QuotesCarousel.css */
+.slick-prev,
+.slick-next {
+  color: #000000; /* Cambia il colore delle frecce */
+  z-index: 1;
+}
+
+.slick-prev:hover,
+.slick-next:hover,
+.slick-prev:focus,
+.slick-next:focus {
+  color: #000000; /* Colore delle frecce al passaggio del mouse */
+}
+
+.slick-dots li button:before {
+  color: #000000; /* Cambia il colore dei trattini */
+}
+
+.slick-dots li.slick-active button:before {
+  color: #000000; /* Cambia il colore dei trattini attivi */
+}
